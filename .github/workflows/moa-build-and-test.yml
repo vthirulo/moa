@@ -22,10 +22,10 @@ jobs:
         working-directory: .github
     steps:
       - uses: actions/checkout@v4
-      - name: dotnet 8.0 setup
+      - name: dotnet 10.0 setup
         uses: actions/setup-dotnet@v4
         with: 
-          dotnet-version: 8.0.x
+          dotnet-version: 10.0.x
       - name: restore dependencies
         run: dotnet restore ../moa.csproj
       - name: build moa without restoring
